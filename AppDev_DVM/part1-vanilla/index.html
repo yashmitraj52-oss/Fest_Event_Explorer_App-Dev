@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fest Event Explorer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Fest Event Explorer</h1>
+    <p class="subtitle">Search • Filter • Sort • Save to My Lineup</p>
+  </header>
+
+  <section id="stats" class="stats">
+    <div class="stat">
+      <div class="stat-number" id="stat-total">0</div>
+      <div class="stat-label">Total Events</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number" id="stat-popular">—</div>
+      <div class="stat-label">Most Popular Category</div>
+    </div>
+  </section>
+
+  <section class="controls">
+    <input id="search" type="text" placeholder="Search events by name..." aria-label="Search events">
+    <div id="categoryBar" class="category-bar">
+
+    </div>
+    <div class="sort-row">
+      <label for="sort">Sort by:</label>
+      <select id="sort">
+        <option value="day-asc">Day (ascending)</option>
+        <option value="reg-desc">Registrations (descending)</option>
+      </select>
+      <button id="resetBtn" class="reset-btn">Reset Filters</button>
+    </div>
+  </section>
+
+  <main>
+    <div id="eventsContainer" class="grid"></div>
+    <p id="emptyState" class="empty hidden">No events found. Try changing your search or filters.</p>
+  </main>
+
+  <aside class="lineup">
+    <h2>My Lineup</h2>
+    <div id="lineupContainer" class="lineup-list"></div>
+    <p id="lineupEmpty" class="muted">Nothing saved yet. Bookmark events to build your lineup.</p>
+  </aside>
+
+  <script src="./schedule.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
